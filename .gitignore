@@ -1,0 +1,7 @@
+data_extracted/*
+!data_extracted/.gitkeep
+results/*
+!results/.gitkeep
+data_revision/
+__pycache__/
+.DS_Store
