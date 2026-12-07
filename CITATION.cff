@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "ALS-motor-unit-coloc: tissue-dependent regulatory associations at ALS risk loci"
+type: software
+authors:
+  - family-names: Bae
+    given-names: Jong Seok
+    orcid: "https://orcid.org/0000-0002-4313-1786"
+    affiliation: "Department of Neurology, Kangdong Sacred Heart Hospital, College of Medicine, Hallym University, Seoul, Korea"
+repository-code: "https://github.com/Whanggu/ALS-motor-unit-coloc"
+doi: 10.5281/zenodo.24889956
+license: MIT
+keywords:
+  - amyotrophic lateral sclerosis
+  - colocalization
+  - eQTL
+  - GWAS
